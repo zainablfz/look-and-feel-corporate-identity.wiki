@@ -5,8 +5,63 @@
 
 # Custom Properties
 
+Na de deeltaak 'look-and-feel-custom-properties' te hebben gemaakt, heb ik de custom properties toegepast op mijn website. Ik heb gebruik gemaakt van kleurcodes, font-property en ``@media (prefers-contrast: more)``. 
 
+## 🎨 Kleur
+In de ``:root`` gebruik ik de custom properties voor kleurcodes, hiermee kan ik de kleuren (waarden) een naam geven en gebruiken als variabel in mijn CSS bestand. Ik heb ervoor gekozen om de drie meest voorkomende kleuren een naam te geven (primaryColor, secundaryColor & tertiaryColor) en de kleuren die vrijwel altijd hetzelfde blijven de naam van de kleur zelf te geven, zoals zwart en wit. 
 
+``` CSS
+:root {
+--primaryColor: #46aa64;
+--secundaryColor: #0a3250;
+--tertiaryColor: #d4e9db;
+--grey: #dfe4e5;
+--black: #000000
+ --white: #ffffff;
+}
+```
+
+Ook is er in de huisstijl vastgelegd om in verband met toegankelijkheid een media query vast te leggen met `prefers-contrast: more`, zodat er indien nodig een duidelijker contrast ontstaat.
+
+```CSS
+@media (prefers-contrast: more) {
+  :root {
+    --green: #135c29;
+  }
+}
+```
+
+## 🔠 Font
+
+Ik heb ook een font property gebruikt om vrijwel alle properties van de font die vaak voorkomen aan te duiden in 1 line code (shorthand).
+
+ ```CSS
+font: normal normal normal 16px/1.5 "AvantGardeGothicMedium";`
+```
+
+# Structuur in CSS
+
+In mijn CSS maak ik gebruik van de BEM benaming. Hiermee begin ik met een block, vervolgens met een element. 
+Hieronder is een voorbeeldcode hoe ik in mijn huidige project de CSS heb gestructureerd. Hierin staat de styling van de header en het 'logo' van de Buurtcampus/ de Hallen. 
+
+``` CSS
+.header {
+  min-height: 100vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(4, 9, 30, 0.7), rgba(4, 9, 30, 0.7)),
+    url(assets/amsterdamwest.jpg);
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+```
+``` CSS
+.header__branding {
+  margin: 0.6em;
+  font-size: 1.6em;
+  font-weight: bold;
+}
+```
 
 
 # Forms
