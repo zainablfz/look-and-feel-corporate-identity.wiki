@@ -7,3 +7,7 @@ Als eerste stap ben ik begonnen met het vergelijken met mijn vorige website met 
 Meer weten over de interface inventory en de living styleguide? [Klik hier!](https://github.com/itsValyria/look-and-feel-living-styleguide/wiki)
 
 # User story
+
+Ik heb gewerkt aan de user story: "Als buurtbewoner van Amsterdam West wil ik een overzicht van alle buurtinitiatieven kunnen bekijken, zodat ik een indruk kan krijgen van wat er allemaal te doen is in de wijk"
+
+Hierbij heb ik een landing page gemaakt zodat gebruikers een indruk krijgen wat er gebeurd in de wijk, maar ook een overzicht kunnen bekijken van wat er wordt aangeboden. 
