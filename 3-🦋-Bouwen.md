@@ -5,23 +5,42 @@ Ik heb voor mezelf 5 conventies uitgekozen waaraan ik mij ga houden tijdens het 
 > Gebruik 2 spaces per keer en geen tabs, of een mix van beide. 
 
 ✔︎ 
+```HTML
+ <section>
+   <h1>Voorbeeld</h1>
+ </section>
+```
 
 
 ✗ 
+```HTML
+ <section>
+     <h1>Voorbeeld</h1>
+ </section>
+```
 
 2. Remove trailing white spaces
 > Geen onnodige spaties 
 
-✔︎ ``` <p>Voorbeeld</p> ```
+✔︎ 
+``` HTML
+ <p>Voorbeeld</p> 
+```
 
 
-✗ ``` <p>Voorbeeld </p> ```
+✗ 
+``` HTML
+ <p>Voorbeeld </p> 
+```
 
 
 3. Capitalization
 > Geen hoofdletters gebruiken
 
-✔︎
+✔︎ 
+``` HTML
+<section class= "overzicht-cards">
+</section>
 
 
 ✗
