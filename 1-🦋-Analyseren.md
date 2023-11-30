@@ -11,3 +11,11 @@ Meer weten over de interface inventory en de living styleguide? [Klik hier!](htt
 Ik heb gewerkt aan de user story: "Als buurtbewoner van Amsterdam West wil ik een overzicht van alle buurtinitiatieven kunnen bekijken, zodat ik een indruk kan krijgen van wat er allemaal te doen is in de wijk"
 
 Hierbij heb ik een landing page gemaakt zodat gebruikers een indruk krijgen wat er gebeurd in de wijk, maar ook een overzicht kunnen bekijken van wat er wordt aangeboden. 
+
+# Feedback vorige sprint
+
+In de vorige sprint review heb ik tijdens de presentatie positieve feedback ontvangen. Ik heb wel een paar punten gekregen die ik mee heb genomen naar deze sprint om eraan te werken:
+
+* De Hallen logo liever niet op de homepagina (was ook niet toegankelijk).
+* Op de homepagina de inleidende tekst de vraag en aanbod meer naar voren laten komen, zodat het duidelijk is. 
+
