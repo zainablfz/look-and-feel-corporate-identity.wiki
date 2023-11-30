@@ -4,18 +4,18 @@ Ik heb voor mezelf 5 conventies uitgekozen waaraan ik mij ga houden tijdens het 
 1. Indentation
 > Gebruik 2 spaces per keer en geen tabs, of een mix van beide. 
 
-✔︎
+✔︎ 
 
 
-✗
+✗ 
 
 2. Remove trailing white spaces
 > Geen onnodige spaties 
 
-✔︎
+✔︎ ``` <p>Voorbeeld</p> ```
 
 
-✗
+✗ ``` <p>Voorbeeld </p> ```
 
 
 3. Capitalization
