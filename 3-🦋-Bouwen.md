@@ -106,7 +106,29 @@ Hieronder is een voorbeeldcode hoe ik in mijn huidige project de CSS heb gestruc
 ```
 
 ## Nesting
+Ik heb ook gebruik gemaakt van CSS Nesting, om mijn css bestand zo overzichtelijk mogelijk te houden en minder te herhalen (DRY ✖︎). Zo hoef ik niet elke keer .text-box te schrijven en alles bij elkaar kan schrijven. 
 
+``` CSS
+.text-box & {
+  width: 90%;
+  color: var(--white);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+
+  & h1 {
+    font-size: 50px;
+  }
+
+  & p {
+    margin: 0.65em 0 2.5em;
+    font-size: 14px;
+    color: var(--white);
+  }
+}
+```
 
 # Forms
 Tijdens de CSS Challenge op 28 november en les van Krijn op 29 november waren we aan de slag gegaan met states en forms. Tijdens de challenge heb ik hiermee geoefend en na de les heb ik geprobeerd dit zelf te maken voor de website om een initiatief aan te melden, want dit vond dit ook een goed moment om ermee te oefenen. Ik heb de form nog geen styling gegeven, maar heb het wel in HTML staan. Ik heb hier ``input type= "text"`` ``"textarea"``, maar ook een ``select`` attribuut voor een dropdown. Ook heb ik er bij alle required bij gezet zodat de gebruiker alle velden moet invullen. 
