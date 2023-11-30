@@ -1,4 +1,4 @@
-Hier beschrijf ik hoe ik mijn CSS heb gestructureerd, met een toelichting over de conventies, custom properties, Nesting en BEM benaming. Ook beschrijf ik hoe ik een form heb gemaakt wat ik heb geleerd tijdens deze sprint. 
+Hier beschrijf ik hoe ik mijn CSS heb gestructureerd, met een toelichting over de conventies, custom properties, nesting en BEM benaming. Ook beschrijf ik hoe ik een form heb gemaakt wat ik heb geleerd tijdens deze sprint. 
 
 # Code Conventies
 Ik heb voor mezelf 5 conventies uitgekozen waaraan ik mij ga houden tijdens het bouwen van mijn website om mijn code zo overzichtelijk mogelijk te houden. 
