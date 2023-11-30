@@ -41,6 +41,8 @@ font: normal normal normal 16px/1.5 "AvantGardeGothicMedium";`
 
 # Structuur in CSS
 
+## Benaming
+
 In mijn CSS maak ik gebruik van de BEM benaming. Hiermee begin ik met een block, vervolgens met een element. 
 Hieronder is een voorbeeldcode hoe ik in mijn huidige project de CSS heb gestructureerd. Hierin staat de styling van de header en het 'logo' van de Buurtcampus/ de Hallen. 
 
@@ -62,6 +64,8 @@ Hieronder is een voorbeeldcode hoe ik in mijn huidige project de CSS heb gestruc
   font-weight: bold;
 }
 ```
+
+## Nesting
 
 
 # Forms
