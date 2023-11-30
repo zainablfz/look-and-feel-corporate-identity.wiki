@@ -1,1 +1,11 @@
-...
+# Huisstijl
+
+
+
+# Toegankelijkheid
+
+
+
+# Responsive
+
+
