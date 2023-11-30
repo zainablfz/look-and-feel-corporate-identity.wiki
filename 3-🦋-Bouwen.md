@@ -2,7 +2,7 @@
 Ik heb voor mezelf 5 conventies uitgekozen waaraan ik mij ga houden tijdens het bouwen van mijn website om mijn code zo overzichtelijk mogelijk te houden. 
 
 1. Indentation
-Gebruik 2 spaces per keer en geen tabs, of een mix van beide. 
+> Gebruik 2 spaces per keer en geen tabs, of een mix van beide. 
 
 ✔︎
 
@@ -10,7 +10,7 @@ Gebruik 2 spaces per keer en geen tabs, of een mix van beide.
 ✗
 
 2. Remove trailing white spaces
-Geen onnodige spaties 
+> Geen onnodige spaties 
 
 ✔︎
 
@@ -19,7 +19,7 @@ Geen onnodige spaties
 
 
 3. Capitalization
-Geen hoofdletters gebruiken
+> Geen hoofdletters gebruiken
 
 ✔︎
 
@@ -35,7 +35,7 @@ Geen hoofdletters gebruiken
 ✗
 
 5. HTML Validity
-Gebruik valide HTML. 
+> Gebruik valide HTML. 
 
 ✔︎
 
