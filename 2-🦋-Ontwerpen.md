@@ -1,10 +1,8 @@
 
 # Schetsen
-Nadat de huisstijl en de user story is vastgelegd, ben ik begonnen met schetsen. Ik heb ervoor gekozen om een mobile, tablet en desktop versie te schetsen zodat ik gelijk kan nadenken hoe dit eruit zal zien op de verschillende devices. Ik had dit vorige keer niet gedaan en liep hierdoor vast tijdens het coderen. 
+Nadat de huisstijl en de user story is vastgelegd, ben ik begonnen met schetsen. Ik heb ervoor gekozen om een mobile en desktop versie te schetsen zodat ik gelijk kan nadenken hoe dit eruit zal zien op mobile. Ik had dit vorige keer niet gedaan en liep hierdoor vast tijdens het coderen. Met de desktop versie heb ik ook een breakdown gemaakt. 
 
 // SCHETSEN
-
-
 
 
 
