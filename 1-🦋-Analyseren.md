@@ -17,5 +17,7 @@ Hierbij heb ik een landing page gemaakt zodat gebruikers een indruk krijgen wat 
 In de vorige sprint review heb ik tijdens de presentatie positieve feedback ontvangen. Ik heb wel een paar punten gekregen die ik mee heb genomen naar deze sprint om eraan te werken:
 
 * De Hallen logo liever niet op de homepagina (was ook niet toegankelijk).
-* Op de homepagina de inleidende tekst de vraag en aanbod meer naar voren laten komen, zodat het duidelijk is. 
+* Op de homepagina de inleidende tekst de vraag en aanbod meer naar voren laten komen, zodat het duidelijk is.
+
+De algemene feedback was dat ze op de homepagina's de vraag en aanbod gelijk te zien moet zijn als je deze opent. 
 
